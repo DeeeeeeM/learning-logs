@@ -1,0 +1,18 @@
+.odd {
+    background-color: rgb(244, 149, 165);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#two {
+    color: rgb(37, 37, 203);
+    font-size: 36px;
+}
+
+.adjust-font-size {
+    font-size: 24px;
+}
+
+#four {
+    background-color: rgb(114, 242, 114);
+    font-weight: bold;
+}
